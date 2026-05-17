@@ -1,0 +1,28 @@
+﻿<Project Sdk="MSTest.Sdk/4.0.2">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseVSTest>true</UseVSTest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TriggerGenerator.Domain\TriggerGenerator.Domain.csproj" />
+    <ProjectReference Include="..\TriggerGenerator.Infrastructure\TriggerGenerator.Infrastructure.csproj" />
+    <ProjectReference Include="..\TriggerGenerator.Presentation\TriggerGenerator.Presentation.csproj" />
+    <ProjectReference Include="..\TriggerGenerator.UI\TriggerGenerator.UI.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="DomainTests\" />
+    <Folder Include="InfrastructureTests\" />
+    <Folder Include="PresenterTests\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TriggerGenerator.Domain/TriggerGenerator.Domain.csproj" Id="d01d3803-96a1-4065-b029-53e489dc47b1" />
+  <Project Path="TriggerGenerator.Infrastructure/TriggerGenerator.Infrastructure.csproj" Id="4016d74e-d40c-4eb9-84e5-cd4f8073612b" />
+  <Project Path="TriggerGenerator.Presentation/TriggerGenerator.Presentation.csproj" Id="a1883f94-5468-48e6-aa25-bf1b1ca27492" />
+  <Project Path="TriggerGenerator.Tests/TriggerGenerator.Tests.csproj" Id="0afcce23-c50c-449a-8d94-d6e1e1a51015" />
+  <Project Path="TriggerGenerator.UI/TriggerGenerator.UI.csproj" />
+</Solution>
